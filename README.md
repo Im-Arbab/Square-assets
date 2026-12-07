@@ -20,5 +20,4 @@ Square Assets helps people explore real estate opportunities and connect with th
 For property enquiries, visit [squareassets.in](https://squareassets.in) and use the contact options on the website.
 
 ## Repository
-
 This repository contains the source code and related assets used for the Square Assets website.
