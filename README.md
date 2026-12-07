@@ -10,7 +10,6 @@ Official website for **Square Assets**, a real estate company based in Noida, Ut
 Square Assets helps people explore real estate opportunities and connect with the team for property-related guidance. The company is based in Noida, India.
 
 ## What you can do
-
 - Learn about Square Assets and its real estate services
 - Get in touch with the team to discuss a property requirement
 - Explore the company’s latest updates and offerings
